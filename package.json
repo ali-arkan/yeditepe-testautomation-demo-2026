@@ -1,0 +1,16 @@
+{
+  "name": "yeditepe-demo-ai",
+  "version": "1.0.0",
+  "description": "Yeditepe University CSE 492 - Test Automation seminar live demo",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:ui": "npx playwright test --ui",
+    "report": "npx playwright show-report"
+  },
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "1.63.0"
+  }
+}
